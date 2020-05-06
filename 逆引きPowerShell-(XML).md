@@ -44,3 +44,11 @@ $xml.AppendChild($bar)
 
 $xml.Save('.\output.xml')
 ```
+
+# CLIXMLファイルの書き出し
+```
+$objects | Export-Clixml -LiteralPath file.xml
+```
+# CLIXMLファイルの読み込み
+$objects = Import-Clixml -LiteralPath file.xml
+```

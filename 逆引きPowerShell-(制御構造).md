@@ -118,3 +118,40 @@ switch -wildcard ("foo") {
     }
 }
 ```
+
+# 例外のハンドリング(try-catch)
+エラーオブジェクトは $error で参照する．
+$errorは今まで発生した例外の情報が格納される配列で，最新のエラー情報が $error[0]に格納される．
+```
+$ErrorActionPreference = "stop"
+
+try {
+    Get-Content "not exists"
+} catch {
+    echo '$error[0] = ' + $error[0]
+}
+echo "foo"
+```
+# 例外のハンドリング(trap)
+trap によるハンドリング．
+trapはブロック単位で定義できるので，関数ごとにエラー処理を定義できる．
+```
+$ErrorActionPreference = "stop"
+
+Get-Content "not exists"
+echo "foo"
+
+trap {
+    echo "trapped!"
+}
+```
+
+# 例外のthrow．
+スローできるのは，「文字列」「.NET Framework の例外クラス」「ErrorRecord クラス（コマンドレットが投げた例外とか）」の３種類
+```
+try {
+    throw "foo"
+} catch {
+    echo $error[0]
+}
+```

@@ -36,3 +36,19 @@ Get-ChildItem C:\tmp\log -Recurse | Where-Object {$_.LastWriteTime -lt (Get-Date
 ```
 Get-ChildItem C:\work\test | Rename-Item -NewName { $_.Name -replace 'test','AAAA' }
 ```
+
+# ディレクトリの内容を整形して表示
+表形式の場合．
+```
+Get-ChildItem c:\windows | Format-Table FullName, LastWriteTime, Length -AutoSize
+```
+リスト形式の場合．
+一覧性には劣るが，長いプロパティはこちらのほうが見やすい．
+```
+Get-ChildItem c:\windows | Format-List FullName, LastWriteTime, Length
+```
+GUIで表示する場合．
+フィルタリング等の簡単な操作ができる．
+```
+Get-ChildItem c:\windows | Select-Object FullName, LastWriteTime, Length | Out-GridView
+```

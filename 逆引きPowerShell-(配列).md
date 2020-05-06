@@ -11,3 +11,10 @@ foreach ($i in @(1, 2, 3, 4)) {
     echo $i
 }
 ```
+# 配列を逆順にする
+```
+$a = "aaa", "bbb", "ccc", "ddd", "eee"
+[array]::Reverse($a)
+$a
+```
+

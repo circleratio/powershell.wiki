@@ -146,7 +146,7 @@ trap {
 }
 ```
 
-# 例外のthrow．
+# 例外のthrow
 スローできるのは，「文字列」「.NET Framework の例外クラス」「ErrorRecord クラス（コマンドレットが投げた例外とか）」の３種類
 ```
 try {

@@ -157,3 +157,8 @@ try {
     echo $error[0]
 }
 ```
+
+# 指定した秒数だけ処理を待機する
+```
+Start-Sleep -Seconds 5
+```

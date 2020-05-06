@@ -12,7 +12,6 @@
 > [Math]::Sqrt(2)
 1.4142135623731
 
-
 > [Math]::Cos([Math]::PI)
 -1
 
@@ -32,7 +31,6 @@ Get-Random を使う．
 ```
 > Get-Random -Minimum 0 -Maximum 100
 37
-
 ```
 配列を与えると，要素をひとつランダムに選んでくれる．
 ```

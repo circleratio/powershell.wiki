@@ -12,3 +12,14 @@
 Echo $str.GetType()
 Echo $num.GetType()
 ```
+#ヒアドキュメント
+シングルクォート，ダブルクォートを @ で囲む．
+```
+$tic= "TIC"
+
+echo @"
+tac
+  $tic
+toe
+"@
+```

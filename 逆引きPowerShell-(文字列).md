@@ -28,6 +28,12 @@ tic     tac
 > "abc" + "def"
 abcdef
 ```
+join を使って，区切り文字を挟んで連結することもできる．
+```
+> ("a", "b", "c", "d") -join ":"
+a:b:c:d
+```
+
 # 文字列置換
 ```
 $s = "Hello, World!"
@@ -113,4 +119,34 @@ $s = "アリスの体重は39kgです。ボブの体重は62kgです。クリス
 実行結果:
 ```
 アリスの体重はとても軽いです。ボブの体重は52kgです。クリスの体重はかなりのものです。
+```
+
+# 正規表現にマッチする部分の抽出
+メールアドレスの@マークの前を抽出する例．
+```
+$mail = 'hogehoge.hoge@gmail.com'
+if($mail -match "(.*)`@(.*)"){
+    $matches[1] # hogehoge.hoge 
+
+    $matches[0] # hogehoge.hoge@gmail.com
+    $matches[2] # gmail.com
+}
+```
+
+# 区切り文字での文字列分割
+```
+> "hoge1:hoge2:hoge3" -split ":"
+hoge1
+hoge2
+hoge3
+
+> $("hoge1:hoge2:hoge3" -split ":")[1]
+```
+二つ目の引数では最大分割数を指定する．
+この場合，指定した数以降のものは，ひとつにまとめられる．
+```
+> "hoge1:hoge2:hoge3:hoge4:hoge5" -split ":", 3
+hoge1
+hoge2
+hoge3:hoge4:hoge5
 ```

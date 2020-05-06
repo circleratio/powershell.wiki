@@ -26,3 +26,9 @@ Get-ChildItem C:\tmp\log | Where-Object{($_.Mode -eq "-a----") -and ($_.LastWrit
 ```
 Get-ChildItem C:\tmp\log -Recurse | Where-Object {$_.LastWriteTime -lt (Get-Date).AddMonths(-36)}
 ```
+
+# フォルダ内のファイル名の一括置換
+この処理はパイプがテキスト渡しでなく，オブジェクトストリーム渡しであることの面目躍如．
+```
+Get-ChildItem C:\work\test | Rename-Item -NewName { $_.Name -replace 'test','AAAA' }
+```

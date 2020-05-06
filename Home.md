@@ -1,3 +1,1 @@
-逆引きPowerShell
-- [逆引きPowerShell (CSV)](https://github.com/circleratio/powershell/wiki/%E9%80%86%E5%BC%95%E3%81%8DPowerShell-(CSV))
-
+本コンテンツは，やりたいことから PowerShell での記述方法を調べるための tips 集です．

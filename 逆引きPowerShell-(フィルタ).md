@@ -3,6 +3,10 @@ cat した結果を ForEach-Object にパイプすることで，１行ずつ処
 ```
 cat sample.txt | % {echo "<li>$_</li>"}
 ```
+先頭に '#' がある行をスキップする場合は次のようにする．
+```
+ Get-Content .\patch_list.txt | Select-String "^#" -NotMatch
+```
 
 # パイプからの入力を加工する
 ```

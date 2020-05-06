@@ -23,3 +23,21 @@ tac
 toe
 "@
 ```
+# 引数
+$arg変数が暗黙で定義されている．
+```
+echo ("Type : " + $args.GetType().Name)
+echo ("Length : " + $args.Length)
+echo ('$args : ' + $args)
+```
+
+# 定数
+```
+set CONSTANT_VALUE "hoge" -option constant
+```
+
+# コマンドの終了コード
+変数 $lastexitcode により，最後に実行したコマンドの終了コードが取れる．
+
+コマンドレットでエラーが発生しても，処理が止まらないのがデフォルト．
+止めたい場合は $ErrorActionPreference = "stop" を定義しておく．

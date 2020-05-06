@@ -17,7 +17,7 @@ CSVの文字エンコーディングを指定できる．
 $products = Import-Csv .\sample.csv -Encoding UTF8
 ```
 
-# 任意の行へのアクセス
+# CSVの任意の行へのアクセス
 Import-Csv を読み込んだ結果を変数に代入すると，配列のようにインデックス指定で任意の行にアクセスできる．
 ```
 $csv = Import-Csv sample.csv
@@ -25,9 +25,16 @@ $csv = Import-Csv sample.csv
 echo $csv[1]
 ```
 
-# CSV を出力する
+# CSV ファイルを出力する
 デフォルトでは，オブジェクトの型情報が１行目に出力される．
 出力させたくない場合は -NoTypeInformation オプションを指定する．
+'''
+$objects | Export-Csv -LiteralPath sample.csv -NoTypeInformation -Encoding Default
+```
+$objectsは任意のオブジェクト配列です．
+必要であればSelect-Objectコマンドレットを併用して，プロパティを絞り込む．
+文字コードはExcelでそのまま読み込み/書き出しができるDefault（日本語環境ではShift_JIS）が無難．
+
 @{} で生成した連想配列（Hashtable）はうまく出力できないので， PSObject に変換してから出力する．
 ```
 $array = @(
@@ -37,4 +44,9 @@ $array = @(
 )
 
 $array | % {New-Object PSObject -Property $_} | Export-Csv out.csv
+```
+
+# CSV ファイルに追記する
+```
+$objects | Export-Csv -LiteralPath file.csv -Append -NoTypeInformation -Encoding Default
 ```

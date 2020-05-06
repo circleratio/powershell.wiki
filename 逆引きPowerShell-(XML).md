@@ -29,7 +29,7 @@ $xmlString = @'
 [xml] $xml = [xml]$xmlString
 
 echo $xml.foo.bar.message
-'''
+```
 
 # XMLの出力
 ```

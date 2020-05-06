@@ -41,3 +41,6 @@ set CONSTANT_VALUE "hoge" -option constant
 
 コマンドレットでエラーが発生しても，処理が止まらないのがデフォルト．
 止めたい場合は $ErrorActionPreference = "stop" を定義しておく．
+
+# 利用できるクラス
+PowerShell は .NET Framework が提供するクラス群を利用できる．

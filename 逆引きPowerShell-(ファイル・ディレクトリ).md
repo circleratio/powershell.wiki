@@ -1,3 +1,9 @@
+# 目次
+* [ディレクトリを作成する](https://github.com/circleratio/powershell/wiki/逆引きPowerShell-(ファイル・ディレクトリ)#%E3%83%87%E3%82%A3%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AA%E3%82%92%E4%BD%9C%E6%88%90%E3%81%99%E3%82%8B)
+* [特定の条件を満たすファイルに対する処理](https://github.com/circleratio/powershell/wiki/逆引きPowerShell-(ファイル・ディレクトリ)#%E7%89%B9%E5%AE%9A%E3%81%AE%E6%9D%A1%E4%BB%B6%E3%82%92%E6%BA%80%E3%81%9F%E3%81%99%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AB%E5%AF%BE%E3%81%99%E3%82%8B%E5%87%A6%E7%90%86)
+* [フォルダ内のファイル名の一括置換](https://github.com/circleratio/powershell/wiki/逆引きPowerShell-(ファイル・ディレクトリ)#%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E5%86%85%E3%81%AE%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E5%90%8D%E3%81%AE%E4%B8%80%E6%8B%AC%E7%BD%AE%E6%8F%9B)
+* [ディレクトリの内容を整形して表示](https://github.com/circleratio/powershell/wiki/逆引きPowerShell-(ファイル・ディレクトリ)#%E3%83%87%E3%82%A3%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AA%E3%81%AE%E5%86%85%E5%AE%B9%E3%82%92%E6%95%B4%E5%BD%A2%E3%81%97%E3%81%A6%E8%A1%A8%E7%A4%BA)
+
 # ディレクトリを作成する
 ```
 function MakeDir($path, $name)

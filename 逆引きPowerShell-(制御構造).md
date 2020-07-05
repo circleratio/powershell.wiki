@@ -1,3 +1,16 @@
+# 目次
+* [forループ](https://github.com/circleratio/powershell/wiki/%E9%80%86%E5%BC%95%E3%81%8DPowerShell-(%E5%88%B6%E5%BE%A1%E6%A7%8B%E9%80%A0)#for%E3%83%AB%E3%83%BC%E3%83%97)
+* [whileループ](https://github.com/circleratio/powershell/wiki/%E9%80%86%E5%BC%95%E3%81%8DPowerShell-(%E5%88%B6%E5%BE%A1%E6%A7%8B%E9%80%A0)#while%E3%83%AB%E3%83%BC%E3%83%97)
+* [if～then～else文](https://github.com/circleratio/powershell/wiki/%E9%80%86%E5%BC%95%E3%81%8DPowerShell-(%E5%88%B6%E5%BE%A1%E6%A7%8B%E9%80%A0)#ifthenelse%E6%96%87)
+* [真偽](https://github.com/circleratio/powershell/wiki/%E9%80%86%E5%BC%95%E3%81%8DPowerShell-(%E5%88%B6%E5%BE%A1%E6%A7%8B%E9%80%A0)#%E7%9C%9F%E5%81%BD)
+* [数値の比較](https://github.com/circleratio/powershell/wiki/%E9%80%86%E5%BC%95%E3%81%8DPowerShell-(%E5%88%B6%E5%BE%A1%E6%A7%8B%E9%80%A0)#%E6%95%B0%E5%80%A4%E3%81%AE%E6%AF%94%E8%BC%83)
+* [文字列の比較](https://github.com/circleratio/powershell/wiki/%E9%80%86%E5%BC%95%E3%81%8DPowerShell-(%E5%88%B6%E5%BE%A1%E6%A7%8B%E9%80%A0)#%E6%96%87%E5%AD%97%E5%88%97%E3%81%AE%E6%AF%94%E8%BC%83)
+* [論理式](https://github.com/circleratio/powershell/wiki/%E9%80%86%E5%BC%95%E3%81%8DPowerShell-(%E5%88%B6%E5%BE%A1%E6%A7%8B%E9%80%A0)#%E8%AB%96%E7%90%86%E5%BC%8F)
+* [switch文](https://github.com/circleratio/powershell/wiki/%E9%80%86%E5%BC%95%E3%81%8DPowerShell-(%E5%88%B6%E5%BE%A1%E6%A7%8B%E9%80%A0)#switch%E6%96%87)
+* [例外のハンドリング(try-catch)](https://github.com/circleratio/powershell/wiki/%E9%80%86%E5%BC%95%E3%81%8DPowerShell-(%E5%88%B6%E5%BE%A1%E6%A7%8B%E9%80%A0)#%E4%BE%8B%E5%A4%96%E3%81%AE%E3%83%8F%E3%83%B3%E3%83%89%E3%83%AA%E3%83%B3%E3%82%B0try-catch)
+* [例外のハンドリング(trap)](https://github.com/circleratio/powershell/wiki/%E9%80%86%E5%BC%95%E3%81%8DPowerShell-(%E5%88%B6%E5%BE%A1%E6%A7%8B%E9%80%A0)#%E4%BE%8B%E5%A4%96%E3%81%AE%E3%83%8F%E3%83%B3%E3%83%89%E3%83%AA%E3%83%B3%E3%82%B0trap)
+* [例外のthrow](https://github.com/circleratio/powershell/wiki/%E9%80%86%E5%BC%95%E3%81%8DPowerShell-(%E5%88%B6%E5%BE%A1%E6%A7%8B%E9%80%A0)#%E4%BE%8B%E5%A4%96%E3%81%AEthrow)
+* [指定した秒数だけ処理を待機する](https://github.com/circleratio/powershell/wiki/%E9%80%86%E5%BC%95%E3%81%8DPowerShell-(%E5%88%B6%E5%BE%A1%E6%A7%8B%E9%80%A0)#%E6%8C%87%E5%AE%9A%E3%81%97%E3%81%9F%E7%A7%92%E6%95%B0%E3%81%A0%E3%81%91%E5%87%A6%E7%90%86%E3%82%92%E5%BE%85%E6%A9%9F%E3%81%99%E3%82%8B)
 
 # forループ
 ```

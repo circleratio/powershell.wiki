@@ -1,7 +1,7 @@
 # 目次
-* [テキストファイルを読み込む](https://github.com/circleratio/powershell/wiki/逆引きPowershell-(シェルとしての使い#%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92%E8%AA%AD%E3%81%BF%E8%BE%BC%E3%82%80)
-* [書き出し](https://github.com/circleratio/powershell/wiki/逆引きPowershell-(シェルとしての使い#%E6%9B%B8%E3%81%8D%E5%87%BA%E3%81%97)
-* [追記](https://github.com/circleratio/powershell/wiki/逆引きPowershell-(シェルとしての使い#%E8%BF%BD%E8%A8%98)
+* [テキストファイルを読み込む](https://github.com/circleratio/powershell/wiki/逆引きPowerShell-(テキストファイル)#%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%82%92%E8%AA%AD%E3%81%BF%E8%BE%BC%E3%82%80)
+* [書き出し](https://github.com/circleratio/powershell/wiki/逆引きPowerShell-(テキストファイル)#%E6%9B%B8%E3%81%8D%E5%87%BA%E3%81%97)
+* [追記](https://github.com/circleratio/powershell/wiki/逆引きPowerShell-(テキストファイル)#%E8%BF%BD%E8%A8%98)
 
 # テキストファイルを読み込む
 ```

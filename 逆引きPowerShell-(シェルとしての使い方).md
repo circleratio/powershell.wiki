@@ -1,3 +1,10 @@
+# 目次
+* [フォルダ移動](https://github.com/circleratio/powershell/wiki/逆引きPowershell-(シェルとしての使い方)#%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E7%A7%BB%E5%8B%95)
+* [リダイレクト](https://github.com/circleratio/powershell/wiki/逆引きPowershell-(シェルとしての使い方)#%E3%83%AA%E3%83%80%E3%82%A4%E3%83%AC%E3%82%AF%E3%83%88)
+* [四則演算](https://github.com/circleratio/powershell/wiki/逆引きPowershell-(シェルとしての使い方)#%E5%9B%9B%E5%89%87%E6%BC%94%E7%AE%97)
+* [テキストファイルの内容を見る](https://github.com/circleratio/powershell/wiki/逆引きPowershell-(シェルとしての使い方)#%E3%83%86%E3%82%AD%E3%82%B9%E3%83%88%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E5%86%85%E5%AE%B9%E3%82%92%E8%A6%8B%E3%82%8B)
+* [オブジェクトのパイプ](https://github.com/circleratio/powershell/wiki/逆引きPowershell-(シェルとしての使い方)#%E3%82%AA%E3%83%96%E3%82%B8%E3%82%A7%E3%82%AF%E3%83%88%E3%81%AE%E3%83%91%E3%82%A4%E3%83%97)
+
 # フォルダ移動
 ```
 > Set-Location <location>

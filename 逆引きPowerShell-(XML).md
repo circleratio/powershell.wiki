@@ -1,3 +1,10 @@
+# 目次
+* [XMLの読み込み](https://github.com/circleratio/powershell/wiki/逆引きPowershell-(シェルと#xml%E3%81%AE%E8%AA%AD%E3%81%BF%E8%BE%BC%E3%81%BF)
+* [XML属性の参照](https://github.com/circleratio/powershell/wiki/逆引きPowershell-(シェルと#xml%E5%B1%9E%E6%80%A7%E3%81%AE%E5%8F%82%E7%85%A7)
+* [XMLの出力](https://github.com/circleratio/powershell/wiki/逆引きPowershell-(シェルと#xml%E3%81%AE%E5%87%BA%E5%8A%9B)
+* [CLIXMLファイルの書き出し](https://github.com/circleratio/powershell/wiki/逆引きPowershell-(シェルと#clixml%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E6%9B%B8%E3%81%8D%E5%87%BA%E3%81%97)
+* [CLIXMLファイルの読み込み](https://github.com/circleratio/powershell/wiki/逆引きPowershell-(シェルと#clixml%E3%83%95%E3%82%A1%E3%82%A4%E3%83%AB%E3%81%AE%E8%AA%AD%E3%81%BF%E8%BE%BC%E3%81%BF)
+
 # XMLの読み込み
 XML 形式の文字列を [xml] でキャストすると，オブジェクトとして扱えるようになる．
 各要素はドット (.) 区切りで参照できる．

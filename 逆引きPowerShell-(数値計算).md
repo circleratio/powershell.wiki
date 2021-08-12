@@ -46,11 +46,19 @@ tic
 # シフト演算子
 左シフト:
 ```
-PS C:\Users\circl> 100 -shl 2
+> 100 -shl 2
 400
 ```
 右シフト:
 ```
-PS C:\Users\circl> 100 -shr 2
+> 100 -shr 2
 25
+```
+
+# 2進数を10進数に変換する
+```
+> [Convert]::ToInt32("111", 2)
+7
+> [Convert]::ToInt32("1000", 2)
+8
 ```

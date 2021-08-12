@@ -191,3 +191,13 @@ hoge1
 hoge2
 hoge3:hoge4:hoge5
 ```
+
+# 文字列を逆順に並べ替える
+```
+> $str = "12345"
+> $array = $str.ToCharArray()
+> [array]::Reverse($array)
+> $str_reversed = $array -join ""
+> $str_reversed
+54321
+```

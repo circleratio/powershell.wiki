@@ -42,3 +42,15 @@ Get-Random を使う．
 > Get-Random -InputObject "tic", "tac", "toe"
 tic
 ```
+
+# シフト演算子
+左シフト:
+```
+PS C:\Users\circl> 100 -shl 2
+400
+```
+右シフト:
+```
+PS C:\Users\circl> 100 -shr 2
+25
+```

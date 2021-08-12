@@ -66,3 +66,17 @@ PowerShell は .NET Framework が提供するクラス群を利用できる．
 ```
 . （参照するps1のパス）
 ```
+
+呼び出されるファイル(lib.ps1とする)
+```
+function Hoge($a, $b) {
+    echo ('$a = ' + $a + ", $b = " + $b)
+}
+```
+
+呼び出すファイル
+```
+. .\lib.ps1
+
+Hoge 'aaa' 'bbb'
+```
